@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="assets/ai-engineer-banner.png" alt="Engineering Intelligence: Data Analytics, AI Engineering, Machine Learning, Generative AI" width="100%">
+<img src="ai-engineer-banner.png" alt="Engineering Intelligence: Data Analytics, AI Engineering, Machine Learning, Generative AI" width="100%">
 
 <br><br>
 
@@ -27,7 +27,7 @@
 I'm an AI Engineer and Data Analyst passionate about transforming data into meaningful insights and building intelligent solutions using Artificial Intelligence, Machine Learning, and modern data technologies. I like projects that go the whole way: raw data, a trustworthy model, and a service someone can actually use.
 
 <div align="center">
-<img src="assets/laptop-coffee-code.png" alt="Laptop plus coffee equals code" width="70%">
+<img src="laptop-coffee-code.png" alt="Laptop plus coffee equals code" width="70%">
 </div>
 
 ---
@@ -41,7 +41,7 @@ I'm an AI Engineer and Data Analyst passionate about transforming data into mean
 - 🛠️ **Currently building:** an LLM-powered data assistant ([LLM-Data-Assistant](https://github.com/Shivam-koli/LLM-Data-Assistant), early stage) and extending [CreditSure](https://github.com/Shivam-koli/CreditSure), my end-to-end loan and insurance risk system.
 
 <div align="center">
-<img src="assets/engineer-definition.png" alt="Engineer (noun): someone who turns data into insights, finds patterns in complexity, transforms algorithms into solutions, and brings ideas to life." width="100%">
+<img src="engineer-definition.png" alt="Engineer (noun): someone who turns data into insights, finds patterns in complexity, transforms algorithms into solutions, and brings ideas to life." width="100%">
 </div>
 
 ---
